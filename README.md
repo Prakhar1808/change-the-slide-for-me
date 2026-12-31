@@ -10,6 +10,11 @@
 A hands-on presentation remote built on an ESP32. It pairs over Bluetooth as a
 keyboard and changes your slides using the board's built-in capacitive touch pad.
 
+![The Commit Theory](./public/demo.webp)
+
+An image of me using this on the event "The Commit Theory" (19th September 2026),
+I have used my phone for the power source here but you can plug in batteries too
+
 - **Tap**  = next slide (`Page Down`)
 - **Hold** (~700 ms) = previous slide (`Page Up`)
 
